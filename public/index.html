@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusHub Modular Express API</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>CampusHub Backend — Lab 03</h1>
+    <p class="meta"><strong>Student:</strong> Hsu Thant Sin | <strong>Student ID:</strong> &lt;b-681103003 &gt;</p>
+    <p>Express.js middleware pipeline, modular routers, and static asset serving.</p>
+ 
+    <h2>Available API Endpoints</h2>
+    <ul>
+      <li><code>GET /api/v1/system/health</code> — Server health &amp; uptime</li>
+      <li><code>GET /api/v1/system/error-test</code> — Global error handler test (500)</li>
+      <li><code>GET /api/v1/items</code> — List all items</li>
+      <li><code>GET /api/v1/items/:id</code> — Get single item by ID</li>
+      <li><code>POST /api/v1/items</code> — Create item (requires <code>x-student-id</code> header &amp; valid body)</li>
+      <li><code>DELETE /api/v1/items/:id</code> — Delete item by ID (requires <code>x-student-id</code> header)</li>
+    </ul>
+  </main>
+</body>
+</html>
