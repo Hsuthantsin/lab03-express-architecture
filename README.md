@@ -10,7 +10,7 @@
 npm install
 npm run dev
 Server runs on http://localhost:3000.
-
+```
 API Endpoints Summary
 Method	Endpoint	                  Description	                              Header / Body
 GET	       /	             Static landing page (public/index.html)	                 None
@@ -21,7 +21,8 @@ GET	/api/v1/items	             List all items                                   
 GET	/api/v1/items/:id	            Get single item by ID	                             None
 POST	/api/v1/items	             Create new item	                          Header: x-student-id,body:{"name":string,           "price": number }
 DELETE	/api/v1/items/:id	          Delete item by ID	                                        Header: x-student-id
-## Verification Screenshots
+
+  ## Verification Screenshots
 * **TC-01 ('GET /'):** [View Screenshot](./screenrecords/sc1.png)
 ![TC-01](./screenrecords/sc1.png)
 
