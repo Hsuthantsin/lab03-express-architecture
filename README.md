@@ -1,8 +1,8 @@
 # Lab 03 — Express.js Architecture
 
 ## Student Information
-* **Full Name:** Yoon Nadi Oo
-* **Student ID:** <YOUR_STUDENT_ID>
+* **Full Name:** Hsu Thant Sin
+* **Student ID:** <b-681103003>
 
 ## Installation & Run Commands
 
